@@ -77,7 +77,7 @@ To test changes with another Python version, pass it to ``uv run``. uv downloads
 
 .. code::
 
-    uv run --python 3.10 pytest
+    uv run --python 3.11 pytest
 
 
 The supported Python versions are listed in the classifiers of
@@ -87,7 +87,7 @@ To check that tsfresh still works with the oldest supported versions of its depe
 
 .. code::
 
-    uv run --python 3.10 --resolution lowest-direct pytest
+    uv run --python 3.11 --resolution lowest-direct pytest
 
 
 Documentation

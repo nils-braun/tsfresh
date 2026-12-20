@@ -12,10 +12,12 @@ Unreleased
       ``pip install --group test``)
     - The ``matrixprofile`` extra was removed, since ``matrixprofile`` can not be
       installed on the supported Python versions anymore
+    - Drop support for Python 3.10, which reached its end of life in October 2026.
+      tsfresh now requires Python 3.11 or newer
     - Raise the minimum versions of the dependencies to the ones that work with
-      Python 3.10, which are now tested in CI: numpy>=1.23.5, pandas>=1.5,
-      statsmodels>=0.13.2, scikit-learn>=1.1, pywavelets>=1.4, tqdm>=4.62,
-      stumpy>=1.13, requests>=2.25, cloudpickle>=2.0 and dask/distributed>=2022.10.
+      Python 3.11, which are now tested in CI: numpy>=1.23.5, pandas>=1.5,
+      statsmodels>=0.13.3, scikit-learn>=1.1.3, pywavelets>=1.4, tqdm>=4.62,
+      stumpy>=1.13, requests>=2.25, cloudpickle>=2.2 and dask/distributed>=2024.4.2.
       ``patsy`` is no longer a direct dependency.
 - Other
     - Replace PyScaffold, ``setup.py`` and ``setup.cfg`` by a ``pyproject.toml``

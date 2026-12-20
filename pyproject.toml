@@ -14,12 +14,11 @@ authors = [
 ]
 license = "MIT"
 license-files = ["LICENSE.txt"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dynamic = ["version"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -36,18 +35,18 @@ dependencies = [
     "numpy>=1.23.5",
     "pandas>=1.5",
     "scipy>=1.14.0",
-    "statsmodels>=0.13.2",
+    "statsmodels>=0.13.3",
     "pywavelets>=1.4",
-    "scikit-learn>=1.1",
+    "scikit-learn>=1.1.3",
     "tqdm>=4.62",
     "stumpy>=1.13",
-    "cloudpickle>=2.0",
+    "cloudpickle>=2.2",
 ]
 
 [project.optional-dependencies]
 dask = [
-    "dask[dataframe]>=2022.10",
-    "distributed>=2022.10",
+    "dask[dataframe]>=2024.4.2",
+    "distributed>=2024.4.2",
 ]
 docs = [
     "Sphinx>=6.1.3",
@@ -71,7 +70,7 @@ test = [
     "pytest-xdist>=3",
     "pytest-benchmark>=4",
     "mock>=4",
-    "matplotlib>=3.5",
+    "matplotlib>=3.6",
     "seaborn>=0.12",
     "ipython>=8",
     "notebook>=6",
